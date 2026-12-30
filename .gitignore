@@ -1,0 +1,18 @@
+# Go
+*.exe
+*.test
+*.out
+/bin/
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Private keys
+*.key
